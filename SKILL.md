@@ -9,7 +9,7 @@ description: "快手公开数据异动信号（只读）：关键词搜视频、
 description_zh: "快手异动信号：基于快手公开数据的只读监测接口，支持关键词搜索视频（最多点赞/最新发布排序）、博主作品与互动数据监控、视频评论抓取三类采集，并对同一作品的多次抓取结果做对比分析，识别互动数突增的爆款冒头、评论激增与数据异常波动，输出结构化 JSON（含标题、作者、点赞/评论/收藏/分享、标签、链接、发布时间），可直接导入 Excel/BI 或交给 AI 生成选题库、竞品对比、KOL 筛选与舆情风险提示。按量 Token 单次最多 10000 条；包月 Token 搜索最多 30、作品最多 50、评论最多 60，超限退出码 1（PLAN_LIMIT）。零第三方依赖，Node.js 16.14+ 内置模块直接运行；需配置环境变量 GUAIKEI_API_TOKEN（可通过 www.guaikei.com 开通获取）。不登录、不发布、不点赞、不评论，无封号风险。"
 description_en: "Kuaishou public-data anomaly signal skill: keyword search for videos (sort by most likes or newest), creator post feeds with engagement stats, and comment scraping; compares repeated captures of the same work to surface engagement spikes, rising viral hits, surging comments, and abnormal data swings. Outputs structured JSON (title, author, digg/comment/share/collect counts, tags, links, publish time) ready for Excel/BI or AI-driven topic libraries, competitor monitoring, KOL screening and reputation alerts. Pay-as-you-go tokens up to 10000 items per run; monthly tokens limited to 30 for search, 50 for posts and 60 for comments, exceeding the plan limit exits with code 1 (PLAN_LIMIT). Zero third-party dependencies, runs on Node.js 16.14+ built-ins only; requires the GUAIKEI_API_TOKEN environment variable (available via www.guaikei.com). Read-only and login-free: no posting, liking, or commenting, no account-ban risk."
 license: MIT
-version: 1.1.5
+version: 1.1.6
 author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
@@ -182,7 +182,7 @@ node "<SKILL_ROOT>/scripts/kuaishou/search-cli.js" --keyword "AI 教程" --sort 
   "message": "搜索任务完成",
   "timestamp": "2026/10/26 16:20:00",
   "request": { "command": "search", "keyword": "具身智能", "sort": 2, "time": 0, "duration": 0, "limit": 20 },
-  "metadata": { "skill_version": "1.1.5", "runtime_version": "22.22.2", "execution_time": 8421 },
+  "metadata": { "skill_version": "1.1.6", "runtime_version": "22.22.2", "execution_time": 8421 },
   "results": [{ "id": "3xabc", "caption": "..." }],
   "cost": 0.08
 }
